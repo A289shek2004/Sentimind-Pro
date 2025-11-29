@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+wordcloud
+nltk
+scikit-learn
+streamlit
+google-api-python-client
+python-dotenv
+plotly
